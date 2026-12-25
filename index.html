@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Voucher ưu đãi · TELOS Academy</title>
+<meta name="description" content="Chọn tối đa 2 voucher ưu đãi khóa học AI-Driven Product Designer và nhắn Zalo cho giáo vụ TELOS Academy.">
+<meta property="og:title" content="Voucher ưu đãi · TELOS Academy">
+<meta property="og:description" content="Chọn tối đa 2 voucher ưu đãi, sau đó nhắn Zalo cho giáo vụ TELOS Academy.">
+<meta property="og:type" content="website">
+<!-- Khi có tên miền: thay https://telos-voucher.vercel.app bằng địa chỉ thật, ví dụ https://voucher.telos.vn -->
+<meta property="og:url" content="https://telos-voucher.vercel.app/">
+<meta property="og:image" content="https://telos-voucher.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/be-vietnam-pro-latin-900.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#E3F1FB">
+<style>
+@font-face{font-family:'Be Vietnam Pro';font-weight:500;font-display:swap;src:url(assets/fonts/be-vietnam-pro-vietnamese-500.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:500;font-display:swap;src:url(assets/fonts/be-vietnam-pro-latin-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Be Vietnam Pro';font-weight:800;font-display:swap;src:url(assets/fonts/be-vietnam-pro-vietnamese-800.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:800;font-display:swap;src:url(assets/fonts/be-vietnam-pro-latin-800.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Be Vietnam Pro';font-weight:900;font-display:swap;src:url(assets/fonts/be-vietnam-pro-vietnamese-900.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Be Vietnam Pro';font-weight:900;font-display:swap;src:url(assets/fonts/be-vietnam-pro-latin-900.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+
+:root{
+  --indigo:#251776;--indigo-deep:#1B126D;--violet:#4535B8;--pink:#EF4A82;--pink-deep:#C81F68;
+  --sky:#40B0E0;--yellow:#FFC945;--bg-a:#E3F1FB;--bg-b:#F6FAFE;--white:#FFFFFF;--muted:#5F5885;
+  --line:rgba(37,23,118,.14);--on-indigo:#F4F1FF;--on-indigo-soft:#B9B0E6;
+  --radius-md:18px;--radius-lg:24px;--radius-pill:999px;
+  --ease-out:cubic-bezier(.16,1,.3,1);--dur-hover:.25s;--dur-reveal:.7s;
+  --gut:clamp(16px,4vw,48px);--stub:68px;
+  --font:'Be Vietnam Pro','Segoe UI',system-ui,-apple-system,sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font:500 16px/1.5 var(--font);color:var(--indigo);background:linear-gradient(180deg,var(--bg-a),var(--bg-b) 38%,var(--white));min-height:100svh;overflow-x:clip;position:relative}
+body::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(rgba(37,23,118,.11) 1px,transparent 1.3px) 0 0/14px 14px}
+h1,p{margin:0}
+.wrap{position:relative;width:min(1000px,100% - 2*var(--gut));margin-inline:auto}
+
+/* ---------- Mở đầu ---------- */
+.hero{padding-block:20px 28px;position:relative}
+.logo{display:block;width:52px;height:auto}
+.hero h1{margin-top:22px;font-size:clamp(38px,min(10.6vw,9vh),72px);line-height:1.2;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+.hero h1 span{display:block}
+.hero p{margin-top:16px;font-size:clamp(17px,1.9vw,21px);color:var(--muted);max-width:44ch;text-wrap:pretty}
+.hero p b{font-weight:800;color:var(--indigo)}
+.sky{position:absolute;inset:0 0 auto;height:420px;overflow:hidden;pointer-events:none}
+.hello{position:absolute;right:-34px;top:-46px;width:clamp(214px,54vw,360px);aspect-ratio:1;border-radius:50%;background:var(--sky)}
+.hello img{position:absolute;left:14%;bottom:7%;width:68%;height:auto;animation:bob 4.2s ease-in-out 2}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-2deg)}}
+
+/* ---------- Voucher ---------- */
+.grid{border:0;margin:0;padding:0;display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.grid legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.v{position:relative;display:grid;cursor:pointer;perspective:1300px;-webkit-tap-highlight-color:transparent;touch-action:manipulation;animation:rise var(--dur-reveal) var(--ease-out) backwards;animation-delay:calc(var(--i)*85ms)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.v input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:3}
+.v::before{content:"";position:absolute;left:6%;right:6%;bottom:-10px;height:46%;border-radius:40px;background:var(--glow);filter:blur(20px);opacity:.42}
+.tilt{position:relative;display:grid;transform:rotateX(calc(var(--rx,0)*1deg)) rotateY(calc(var(--ry,0)*1deg));will-change:transform}
+.face{position:relative;display:flex;flex-direction:column;border-radius:var(--radius-md);overflow:hidden;color:var(--on-indigo);background:var(--g);container-type:inline-size;
+  --n1:radial-gradient(circle 12px at 0 calc(100% - var(--stub)),#0000 96%,#000);--n2:radial-gradient(circle 12px at 100% calc(100% - var(--stub)),#0000 96%,#000);
+  -webkit-mask:var(--n1),var(--n2);-webkit-mask-composite:source-in;mask:var(--n1),var(--n2);mask-composite:intersect}
+.face canvas{position:absolute;inset:0;width:100%;height:100%;display:none}
+.gl .face canvas{display:block}
+.body{position:relative;flex:1;padding:20px 22px 22px;display:flex;flex-direction:column}
+.mark{width:42px;height:42px;fill:var(--on-indigo);margin-bottom:auto}
+.kind{margin-top:30px;font-size:16px;line-height:1.2;font-weight:800}
+.nw{white-space:nowrap}
+.amt{align-self:flex-start;white-space:nowrap;font-size:clamp(34px,14.2cqw,66px);line-height:1.12;font-weight:900;letter-spacing:0;
+  color:transparent;background:linear-gradient(100deg,#8FD8F5,#FF9CC0 48%,#FFDC85 72%,#A9C8FF);-webkit-background-clip:text;background-clip:text}
+.gl .amt{background:none}
+.gl .mark{fill:transparent}
+.desc{margin-top:8px;font-size:16px;line-height:1.45;color:var(--on-indigo);text-wrap:pretty;max-width:44ch}
+.desc b{font-weight:800}
+.stub{position:relative;height:var(--stub);padding:0 14px 0 22px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.stub::before{content:"";position:absolute;left:20px;right:20px;top:-1px;height:2px;background:repeating-linear-gradient(90deg,rgba(244,241,255,.5) 0 7px,transparent 7px 14px)}
+.code{font-weight:800;font-size:17px;letter-spacing:.04em}
+.pick{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:104px;height:42px;padding:0 16px;border-radius:var(--radius-pill);font-weight:800;font-size:15px;white-space:nowrap;box-shadow:inset 0 0 0 2px var(--on-indigo);transition:background var(--dur-hover) var(--ease-out),color var(--dur-hover) var(--ease-out)}
+.pick svg{display:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pick .on{display:none}
+.v:has(:checked) .pick{background:var(--yellow);color:var(--indigo-deep);box-shadow:none}
+.v:has(:checked) .pick svg,.v:has(:checked) .pick .on{display:inline}
+.v:has(:checked) .pick .off{display:none}
+/* Voucher được chọn: khung selection kiểu Figma */
+.sel{position:absolute;inset:-6px;border:2.5px solid var(--sky);z-index:2;pointer-events:none;opacity:0;transform:scale(1.03);transition:opacity var(--dur-hover) var(--ease-out),transform var(--dur-hover) var(--ease-out)}
+.sel i{position:absolute;width:13px;height:13px;background:#fff;border:2.5px solid var(--sky)}
+.sel i:nth-child(1){left:-8px;top:-8px}.sel i:nth-child(2){right:-8px;top:-8px}.sel i:nth-child(3){left:-8px;bottom:-8px}.sel i:nth-child(4){right:-8px;bottom:-8px}
+.v:has(:checked) .sel{opacity:1;transform:none}
+.v:has(:focus-visible) .tilt{outline:3px solid var(--sky);outline-offset:9px;border-radius:var(--radius-md)}
+.v.no .tilt{animation:no .4s var(--ease-out)}
+@keyframes no{20%{translate:-7px}45%{translate:6px}70%{translate:-3px}}
+
+.gyro{display:block;margin:22px auto 0;min-height:44px;padding:0 20px;border:0;background:none;color:var(--muted);font:500 15px var(--font);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.gyro[hidden]{display:none}
+
+/* ---------- Khối liên hệ: nằm cuối form, dính đáy màn hình khi đã chọn ---------- */
+.dock{z-index:10;width:min(560px,100%);margin:34px auto 0;padding:18px;border-radius:var(--radius-lg);background:var(--white);box-shadow:0 0 0 2px var(--line),0 18px 44px -18px rgba(37,23,118,.5)}
+.dock.on{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));animation:up .5s var(--ease-out)}
+@keyframes up{from{transform:translateY(60px);opacity:0}}
+.say{padding-inline:6px;min-height:48px}
+.say b{display:block;font-weight:800;font-size:17px;line-height:1.35;overflow-wrap:anywhere}
+.say b code{font:inherit;-webkit-user-select:all;user-select:all}
+.say span{display:block;font-size:15px;line-height:1.4;color:var(--muted)}
+.zalo{margin-top:14px;display:flex;align-items:center;justify-content:center;min-height:58px;padding:0 12px;white-space:nowrap;border-radius:var(--radius-pill);background:var(--pink);color:#fff;font-weight:800;font-size:19px;line-height:1.2;text-decoration:none;text-align:center;transition:transform var(--dur-hover) var(--ease-out),background var(--dur-hover) var(--ease-out)}
+.zalo:focus-visible,.gyro:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.end{padding:34px 0 calc(34px + env(safe-area-inset-bottom));text-align:center;font-size:15px;color:var(--muted)}
+.end span{display:block;margin-top:12px}
+.more{display:flex;align-items:center;justify-content:center;width:min(524px,100% - 36px);min-height:56px;margin-inline:auto;border-radius:var(--radius-pill);box-shadow:inset 0 0 0 2.5px var(--indigo);color:var(--indigo);font-weight:800;font-size:17px;text-decoration:none;transition:background var(--dur-hover) var(--ease-out),color var(--dur-hover) var(--ease-out)}
+@media (hover:hover){.more:hover{background:var(--indigo);color:#fff}.zalo:hover{transform:translateY(-2px);background:var(--pink-deep)}.v:hover input:not(:checked)~.tilt .pick{background:var(--on-indigo);color:var(--indigo-deep)}}
+@media (min-width:760px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+  .hero{padding-block:36px 52px}.logo{width:72px}.hello{right:max(var(--gut),50vw - 500px);top:-70px}.kind{margin-top:44px}.body{padding:24px 28px 26px}.stub{padding:0 18px 0 28px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk" viewBox="0 0 108 100"><path d="M42.2574 49.0042C42.2574 55.4473 47.6414 60.7473 54.1867 60.7473C60.732 60.7473 66.116 55.4473 66.116 49.0042C66.116 42.5611 60.732 37.2611 54.1867 37.2611C47.6414 37.2611 42.2574 42.5611 42.2574 49.0042Z"/><path d="M15.5482 27.077C26.3163 8.78688 48.8025 0.681045 68.755 7.53983L67.277 11.4888C59.8872 8.99472 51.7584 8.57904 43.7351 10.6575C24.6271 15.7496 12.17 33.4162 14.0702 52.7455L19.2431 52.2259C17.554 35.3907 28.4276 20.0103 45.1075 15.5417C61.7874 11.1771 78.9952 19.179 86.1739 34.5593L90.8189 32.4809C86.8073 23.9594 80.0509 17.3084 72.0276 13.4633L75.4058 4.73396L73.0833 3.69475C50.1748 -5.65813 23.4659 3.27907 11.1143 24.479C-1.34283 45.6788 4.14676 72.9061 23.7826 87.7668L26.9497 83.7139C9.31964 70.412 4.46347 45.9906 15.5482 27.077Z"/><path d="M87.3349 19.6986C100.214 33.8318 102.431 54.4082 92.7189 70.9316C81.6342 89.9492 57.7756 97.9511 37.1896 89.5335L35.1838 94.2099C41.3068 96.704 47.7465 97.9511 54.0807 97.9511C71.394 97.9511 88.1795 89.0139 97.2584 73.5297C108.026 55.1356 105.598 32.1691 91.241 16.3731L87.3349 19.6986Z"/><path d="M17.5541 65.4238C24.2049 79.8688 38.6679 88.7021 54.081 88.7021C57.5647 88.7021 61.0485 88.2864 64.6379 87.3511C83.6403 82.259 96.0974 64.5924 94.1972 45.2631L89.0243 45.7827C90.7134 62.6179 79.8398 78.1021 63.1599 82.4668C47.4301 86.6236 31.0669 79.6609 23.2548 65.7355L27.1609 64.0728C29.8001 68.6453 33.7061 72.5943 38.5623 75.2963C43.4185 78.1021 48.8025 79.4531 54.081 79.4531C62.4209 79.4531 70.6553 76.1276 76.6727 69.6845L78.4674 67.71L71.1831 61.5787C72.45 59.916 73.5057 57.9415 74.2446 55.863C77.2006 47.4454 74.4558 37.9886 67.2771 32.4808L64.11 36.4298C69.494 40.6906 71.6054 47.7572 69.3885 54.2003C67.1715 60.6434 60.943 64.9042 54.081 65.0081V70.1002C59.1483 70.1002 63.8989 68.3335 67.5938 65.2159L70.8664 68.0218C62.6321 75.1923 50.7028 76.4394 41.096 70.9316C40.7793 70.7237 40.357 70.5159 40.0403 70.308L45.8466 63.1375L43.8408 61.5787C38.4567 57.3179 36.3454 50.2513 38.5623 43.8082C40.7793 37.3651 47.0078 33.1043 53.8698 33.0004V27.9083C48.8025 27.9083 43.9463 29.7789 40.2514 32.7926L37.1899 29.9867C45.4243 22.8162 57.3536 21.5691 67.0659 27.0769C77.5173 33.0004 82.3735 45.1592 78.7841 56.4866L83.7458 57.9415C88.0742 44.3278 82.2679 29.7789 69.7052 22.6083C57.1425 15.4378 41.4127 17.828 31.4892 28.324L29.6945 30.1945L36.8732 36.4298C35.6064 38.0925 34.5507 39.9631 33.9173 42.0415C31.2781 49.6278 33.2839 58.0454 38.9846 63.761L36.2398 67.0865C29.3778 60.5395 26.633 50.7709 29.5889 41.418L24.6272 39.9631C22.5158 46.5101 22.8325 53.3689 25.0495 59.3964L16.2873 63.0336L17.5541 65.4238Z"/></symbol></svg>
+<div class="sky" aria-hidden="true"><div class="hello"><img src="assets/mascot.webp" width="547" height="500" alt=""></div></div>
+<header class="wrap hero">
+  <div style="position:relative">
+    <svg class="logo" role="img" aria-label="TELOS Academy" width="112" height="155" viewBox="0 0 112 155" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 112.978V117.259H6.19256V135.681H10.7382V117.259H16.9636V112.978H0Z" fill="#241775"/><path d="M27.3408 126.308H36.0696V122.092H27.3408V117.259H36.8931V112.978H22.7952V135.681H37.0578V131.4H27.3408V126.308Z" fill="#241775"/><path d="M48.1014 112.978H43.5558V135.681H56.8962V131.4H48.1014V112.978Z" fill="#241775"/><path d="M82.1736 132.73C84.5123 130.427 85.6651 127.638 85.6651 124.329C85.6651 121.021 84.5123 118.232 82.1736 115.961C79.8349 113.659 77.0022 112.523 73.6753 112.523C70.3484 112.523 67.5157 113.659 65.177 115.961C62.8713 118.232 61.7184 121.021 61.7184 124.329C61.7184 127.638 62.8713 130.427 65.177 132.73C67.5157 135 70.3484 136.135 73.6753 136.135C77.0022 136.135 79.8349 135 82.1736 132.73ZM68.3721 129.681C66.9557 128.286 66.2311 126.503 66.2311 124.329C66.2311 122.156 66.9557 120.372 68.3721 118.978C69.7885 117.583 71.5672 116.87 73.6753 116.87C75.7834 116.87 77.5621 117.583 78.9785 118.978C80.3949 120.372 81.1196 122.156 81.1196 124.329C81.1196 126.503 80.3949 128.286 78.9785 129.681C77.5621 131.076 75.7834 131.757 73.6753 131.757C71.5672 131.757 69.7885 131.076 68.3721 129.681Z" fill="#241775"/><path d="M100.026 136.135C102.497 136.135 104.506 135.519 106.054 134.287C107.602 133.054 108.393 131.4 108.393 129.292C108.393 127.995 108.031 126.859 107.536 126.081C107.108 125.302 106.054 124.492 105.362 124.07C105.033 123.843 104.539 123.616 103.913 123.389C103.287 123.129 102.793 122.935 102.431 122.837L100.85 122.319C99.137 121.8 97.9841 121.313 97.3583 120.891C96.7654 120.437 96.4689 119.854 96.4689 119.14C96.4689 117.81 97.6218 116.87 99.4993 116.87C101.509 116.87 102.991 117.843 103.913 119.789L107.734 117.616C106.153 114.405 103.221 112.523 99.4993 112.523C97.4242 112.523 95.6125 113.14 94.1302 114.372C92.648 115.572 91.9233 117.226 91.9233 119.27C91.9233 121.346 92.6809 122.902 94.0973 123.94C95.5466 124.946 96.7983 125.432 98.8735 126.048C100.751 126.567 102.036 127.054 102.76 127.508C103.485 127.93 103.847 128.546 103.847 129.357C103.847 130.751 102.694 131.757 100.158 131.757C97.523 131.757 95.7443 130.589 94.8549 128.286L90.9681 130.524C92.2527 133.995 95.4478 136.135 100.026 136.135Z" fill="#241775"/><path d="M42.2574 49.0042C42.2574 55.4473 47.6414 60.7473 54.1867 60.7473C60.732 60.7473 66.116 55.4473 66.116 49.0042C66.116 42.5611 60.732 37.2611 54.1867 37.2611C47.6414 37.2611 42.2574 42.5611 42.2574 49.0042Z" fill="#241775"/><path d="M15.5482 27.077C26.3163 8.78688 48.8025 0.681045 68.755 7.53983L67.277 11.4888C59.8872 8.99472 51.7584 8.57904 43.7351 10.6575C24.6271 15.7496 12.17 33.4162 14.0702 52.7455L19.2431 52.2259C17.554 35.3907 28.4276 20.0103 45.1075 15.5417C61.7874 11.1771 78.9952 19.179 86.1739 34.5593L90.8189 32.4809C86.8073 23.9594 80.0509 17.3084 72.0276 13.4633L75.4058 4.73396L73.0833 3.69475C50.1748 -5.65813 23.4659 3.27907 11.1143 24.479C-1.34283 45.6788 4.14676 72.9061 23.7826 87.7668L26.9497 83.7139C9.31964 70.412 4.46347 45.9906 15.5482 27.077Z" fill="#241775"/><path d="M87.3349 19.6986C100.214 33.8318 102.431 54.4082 92.7189 70.9316C81.6342 89.9492 57.7756 97.9511 37.1896 89.5335L35.1838 94.2099C41.3068 96.704 47.7465 97.9511 54.0807 97.9511C71.394 97.9511 88.1795 89.0139 97.2584 73.5297C108.026 55.1356 105.598 32.1691 91.241 16.3731L87.3349 19.6986Z" fill="#241775"/><path d="M17.5541 65.4238C24.2049 79.8688 38.6679 88.7021 54.081 88.7021C57.5647 88.7021 61.0485 88.2864 64.6379 87.3511C83.6403 82.259 96.0974 64.5924 94.1972 45.2631L89.0243 45.7827C90.7134 62.6179 79.8398 78.1021 63.1599 82.4668C47.4301 86.6236 31.0669 79.6609 23.2548 65.7355L27.1609 64.0728C29.8001 68.6453 33.7061 72.5943 38.5623 75.2963C43.4185 78.1021 48.8025 79.4531 54.081 79.4531C62.4209 79.4531 70.6553 76.1276 76.6727 69.6845L78.4674 67.71L71.1831 61.5787C72.45 59.916 73.5057 57.9415 74.2446 55.863C77.2006 47.4454 74.4558 37.9886 67.2771 32.4808L64.11 36.4298C69.494 40.6906 71.6054 47.7572 69.3885 54.2003C67.1715 60.6434 60.943 64.9042 54.081 65.0081V70.1002C59.1483 70.1002 63.8989 68.3335 67.5938 65.2159L70.8664 68.0218C62.6321 75.1923 50.7028 76.4394 41.096 70.9316C40.7793 70.7237 40.357 70.5159 40.0403 70.308L45.8466 63.1375L43.8408 61.5787C38.4567 57.3179 36.3454 50.2513 38.5623 43.8082C40.7793 37.3651 47.0078 33.1043 53.8698 33.0004V27.9083C48.8025 27.9083 43.9463 29.7789 40.2514 32.7926L37.1899 29.9867C45.4243 22.8162 57.3536 21.5691 67.0659 27.0769C77.5173 33.0004 82.3735 45.1592 78.7841 56.4866L83.7458 57.9415C88.0742 44.3278 82.2679 29.7789 69.7052 22.6083C57.1425 15.4378 41.4127 17.828 31.4892 28.324L29.6945 30.1945L36.8732 36.4298C35.6064 38.0925 34.5507 39.9631 33.9173 42.0415C31.2781 49.6278 33.2839 58.0454 38.9846 63.761L36.2398 67.0865C29.3778 60.5395 26.633 50.7709 29.5889 41.418L24.6272 39.9631C22.5158 46.5101 22.8325 53.3689 25.0495 59.3964L16.2873 63.0336L17.5541 65.4238Z" fill="#241775"/><path d="M10.8997 154.695H8.42995L7.73843 152.621H3.14477L2.45325 154.695H0L4.03386 143.17H6.84933L10.8997 154.695ZM5.44983 145.788L3.86921 150.497H7.03044L5.44983 145.788Z" fill="#241775"/><path d="M22.8296 154.926C21.1009 154.926 19.6684 154.35 18.5324 153.197C17.3963 152.044 16.8365 150.628 16.8365 148.933C16.8365 147.237 17.3963 145.804 18.5324 144.668C19.6684 143.516 21.1009 142.939 22.8296 142.939C24.9207 142.939 26.7977 143.993 27.7855 145.656L25.8262 146.792C25.25 145.755 24.1468 145.146 22.8296 145.146C21.71 145.146 20.8045 145.491 20.113 146.199C19.4379 146.907 19.0922 147.813 19.0922 148.933C19.0922 150.036 19.4379 150.941 20.113 151.649C20.8045 152.357 21.71 152.703 22.8296 152.703C24.1468 152.703 25.2829 152.077 25.8262 151.073L27.7855 152.209C26.7977 153.872 24.9371 154.926 22.8296 154.926Z" fill="#241775"/><path d="M44.7746 154.695H42.3049L41.6133 152.621H37.0197L36.3282 154.695H33.8749L37.9088 143.17H40.7243L44.7746 154.695ZM39.3247 145.788L37.7441 150.497H40.9054L39.3247 145.788Z" fill="#241775"/><path d="M51.6563 143.17H56.2335C57.8141 143.17 59.1313 143.73 60.1851 144.833C61.2553 145.936 61.7821 147.303 61.7821 148.933C61.7821 150.563 61.2553 151.929 60.1851 153.032C59.1313 154.135 57.8141 154.695 56.2335 154.695H51.6563V143.17ZM53.9285 152.522H56.2335C57.2379 152.522 58.0446 152.193 58.6703 151.534C59.296 150.859 59.6088 150.003 59.6088 148.933C59.6088 147.862 59.296 147.006 58.6703 146.348C58.0446 145.673 57.2379 145.343 56.2335 145.343H53.9285V152.522Z" fill="#241775"/><path d="M71.4287 149.937V152.522H76.2858V154.695H69.1565V143.17H76.2035V145.343H71.4287V147.797H75.7918V149.937H71.4287Z" fill="#241775"/><path d="M92.5904 143.17H94.9284V154.695H92.6727V147.22L89.4291 152.571H89.1657L85.9221 147.237V154.695H83.65V143.17H85.988L89.2974 148.62L92.5904 143.17Z" fill="#241775"/><path d="M109.391 143.17H111.96L108.008 150.2V154.695H105.753V150.2L101.818 143.17H104.386L106.889 147.978L109.391 143.17Z" fill="#241775"/></svg>
+    <h1><span>Chọn</span><span>voucher</span><span>ưu đãi</span></h1>
+    <p>Chọn <b>tối đa 2 hạng mục</b>, sau đó nhắn qua Zalo bên dưới. Giáo vụ TELOS Academy sẽ phản hồi với bạn trong vòng 48h.</p>
+  </div>
+</header>
+
+<main class="wrap">
+<form id="form" onsubmit="return false">
+  <fieldset class="grid" id="grid"><legend>Voucher ưu đãi, chọn tối đa 2</legend></fieldset>
+  <button class="gyro" id="gyro" type="button" hidden>Nghiêng điện thoại để đổi màu mực</button>
+  <section class="dock" id="dock" aria-label="Liên hệ giáo vụ">
+    <div class="say" id="say" role="status"></div>
+    <a class="zalo" id="zalo">Nhắn Zalo cho giáo vụ</a>
+  </section>
+</form>
+</main>
+<footer class="wrap end"><a class="more" href="https://academy.telos.vn">Tìm hiểu các khóa học</a><span>academy.telos.vn</span></footer>
+
+<script>
+/* ===== PHẦN CẦN SỬA KHI ĐỔI NỘI DUNG ===== */
+const CONFIG={
+  ZALO:'https://zalo.me/0949165064',   // Zalo nhận mã voucher
+  MAX:2,
+  VOUCHERS:[
+    {code:'TLA_COMBO3',kind:'Giảm',amount:'1.000.000đ',desc:'Ưu đãi khi đăng ký <b>Combo 3 khóa</b> trong chuỗi AI-Driven Product Designer',art:'combo',ground:['#2A1A8C','#1B126D','#5A2BB0'],glow:'#7A5BE8',ink:0},
+    {code:'TLA_K01',kind:'Giảm',amount:'500.000đ',desc:'Ưu đãi <b>khóa 01 · AI &amp; Tools Foundation</b> (khóa mở đầu chuỗi AI-Driven Product Designer)',art:'one',ground:['#0B4F78','#14206E','#1B126D'],glow:'#40B0E0',ink:0},
+    {code:'TLA_NVDN',kind:'Ưu đãi',amount:'500.000đ',desc:'Dành cho <b>nhân viên doanh nghiệp</b> đăng ký khóa học trong chuỗi AI-Driven Product Designer',art:'pair',ground:['#6B1558','#36136F','#1B126D'],glow:'#EF4A82',ink:0},
+    {code:'TLA_DN',kind:'Ưu đãi',amount:'10%',desc:'Khi <b>doanh nghiệp</b> đăng ký tư vấn khóa đào tạo cùng TELOS Academy',art:'rose',ground:['#1E1E24','#1C1747','#1B126D'],glow:'#C99A3C',ink:1}
+  ]};
+</script>
+<script id="frag" type="x-shader">#version 300 es
+precision highp float;
+uniform sampler2D M;       // R = nét hoa văn, G = mảng logo, B = chữ và logo nổi
+uniform vec2 T,R,C;        // góc nghiêng, kích thước, tâm hoa văn (theo bề ngang)
+uniform vec3 P0,P1,P2;uniform float K;   // nền thẻ, loại mực (0 sắc TELOS, 1 nhũ vàng)
+out vec4 o;
+const float P=6.2831853;
+float hash(vec2 p){vec3 a=fract(vec3(p.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}
+vec3 ink(float t){
+  float a=.5+.5*cos(P*t),b=.5+.5*cos(P*(t+.3)),c=.5+.5*cos(P*(t*.5+.1));
+  vec3 e=mix(vec3(.25,.72,.95),vec3(.48,.38,1.),a);
+  e=mix(e,vec3(.98,.29,.54),smoothstep(.45,.95,b));
+  e=mix(e,vec3(1.,.80,.30),smoothstep(.8,1.,c)*.85);
+  return mix(e,mix(vec3(.62,.38,.12),vec3(1.,.92,.68),pow(a,1.4)),K);
+}
+vec3 lift(vec3 c,float q){vec3 l=pow(max(c,0.),vec3(2.2));float y=dot(l,vec3(.2126,.7152,.0722));
+  return pow(mix(l,vec3(1.),clamp((q-y)/(1.-y+1e-4),0.,1.)),vec3(1./2.2));}
+float sweep(vec2 q,float k){return smoothstep(.2,1.,.5+.5*sin(dot(q,vec2(2.6,3.4))+10.*T.x+8.*T.y+k));}
+void main(){
+  vec2 uv=gl_FragCoord.xy/R;uv.y=1.-uv.y;float as=R.y/R.x;vec2 q=vec2(uv.x,uv.y*as);
+  vec3 V=normalize(vec3(-T.x,T.y,1.)),L=normalize(vec3(.35-1.6*T.x,.55+1.6*T.y,.75)),H=normalize(L+V);
+  float base=dot(H.xy,vec2(1.7,1.1))*2.;
+  float g=dot(uv,vec2(.45,.55));
+  vec3 col=mix(mix(P0,P1,smoothstep(.05,.5,g)),P2,smoothstep(.5,.95,g));
+  vec2 e=q-vec2(.7-1.4*T.x,.2+1.4*T.y);col+=exp(-dot(e,e)*6.)*vec3(.09,.08,.12);
+  vec2 s=T*vec2(1.,-1.);
+  float mg=texture(M,uv-s*vec2(.012,.012/as)).r,mr=texture(M,uv-s*vec2(.042,.042/as)).g,mt=texture(M,uv).b;
+  vec2 d=q-C;float r=length(d);vec2 dir=d/max(r,1e-3);dir.y=-dir.y;
+  float sw=sweep(q,0.),sr=sweep(vec2(1.-q.x,q.y),-2.2-16.*T.x);
+  float bt=.5+.5*cos(P*(dot(dir,H.xy)*.9*smoothstep(0.,.3,r)+r*.6+base*.6));
+  vec3 cr=mix(mix(vec3(.30,.78,1.),vec3(1.,.30,.58),bt),mix(vec3(.72,.46,.16),vec3(1.,.86,.55),bt),K);
+  col=mix(col,cr,mr*(.14+.34*sr));
+  vec3 cg=lift(ink(dot(dir,H.xy)*2.2+r*1.8+base),.22);
+  col=mix(col,cg,clamp(mg*(.16+.84*pow(sw,1.35)),0.,1.));
+  vec3 ct=lift(ink(q.x*.95+q.y*.6+base*1.25)*(.8+.5*sweep(q*vec2(1.3,1.),.8)),.46);
+  vec2 px=1.2/R;
+  vec2 gr=vec2(texture(M,uv+vec2(px.x,0.)).b-texture(M,uv-vec2(px.x,0.)).b,texture(M,uv-vec2(0.,px.y)).b-texture(M,uv+vec2(0.,px.y)).b);
+  ct-=dot(gr,normalize(L.xy))*.22;
+  col=mix(col,ct,mt);
+  vec2 cell=q*92.,id=floor(cell),f=fract(cell)-.5;float h1=hash(id),h2=hash(id+17.3),h3=hash(id+41.7);
+  float fire=pow(max(dot(normalize(vec3(h1*1.5-.6,h2*1.5-.5,1.)),H),0.),220.)*step(.5,h3)*smoothstep(.5,.12,length(f));
+  col+=fire*mix(vec3(1.),.5+.5*cos(P*(h1+vec3(0.,.33,.67))),.45)*min(1.,mg*.9+mr*.5);
+  o=vec4(clamp(col,0.,1.),1.);
+}</script>
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)');
+const grid=$('grid'),dock=$('dock'),say=$('say'),zalo=$('zalo');zalo.href=CONFIG.ZALO;
+const HEX=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+
+grid.insertAdjacentHTML('beforeend',CONFIG.VOUCHERS.map((v,i)=>`<label class="v" style="--i:${i};--glow:${v.glow};--g:linear-gradient(140deg,${v.ground[0]},${v.ground[1]} 55%,${v.ground[2]})">
+<input type="checkbox" value="${v.code}">
+<span class="tilt"><span class="face"><canvas aria-hidden="true"></canvas>
+<span class="body"><svg class="mark" aria-hidden="true"><use href="#mk"/></svg><span class="kind">${v.kind}</span><span class="amt">${v.amount}</span><span class="desc">${v.desc.replace('AI-Driven','<span class="nw">AI-Driven</span>')}</span></span>
+<span class="stub"><span class="code">${v.code}</span><span class="pick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 8.5l3.6 3.6 7.4-8"/></svg><span class="off">Chọn</span><span class="on">Đã chọn</span></span></span></span>
+<span class="sel" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></label>`).join(''));
+const cards=[...grid.querySelectorAll('.v')].map((el,i)=>({el,v:CONFIG.VOUCHERS[i],box:el.querySelector('input'),tilt:el.querySelector('.tilt'),face:el.querySelector('.face'),cv:el.querySelector('canvas'),x:0,y:0,vx:0,vy:0,aim:null,seen:false,dirty:true}));
+
+/* ---------- Chọn voucher = chép mã ---------- */
+let picked=[];
+const store={get(){try{return JSON.parse(sessionStorage.getItem('tla-voucher'))||[]}catch{return[]}},set(v){try{sessionStorage.setItem('tla-voucher',JSON.stringify(v))}catch{}}};
+function legacyCopy(t){const a=document.createElement('textarea'),f=document.activeElement;a.value=t;a.readOnly=true;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.append(a);a.select();a.setSelectionRange(0,t.length);let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();f?.focus({preventScroll:true});return ok}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch{return legacyCopy(t)}}
+const codes=()=>picked.join(', ');
+function tell(head,sub){say.innerHTML=`<b>${head}</b><span>${sub}</span>`}
+function report(ok){
+  const on=picked.length>0;dock.classList.toggle('on',on);
+  if(!on)tell('Bạn chưa chọn voucher nào','Chạm vào voucher để chọn và chép mã.');
+  else if(ok)tell(`Đã chép mã <code>${codes()}</code>`,'Mở Zalo rồi dán mã vào khung chat.');
+  else tell(`Mã của bạn: <code>${codes()}</code>`,'Máy chưa tự chép được. Chạm giữ vào mã để chép, hoặc nhập mã khi nhắn Zalo.')}
+grid.addEventListener('change',async e=>{
+  const c=cards.find(c=>c.box===e.target),code=c.v.code;
+  if(c.box.checked&&picked.length>=CONFIG.MAX){c.box.checked=false;c.el.classList.remove('no');void c.el.offsetWidth;c.el.classList.add('no');
+    tell(`Bạn đã chọn đủ ${CONFIG.MAX} voucher`,`Đang giữ mã ${codes()}. Bỏ chọn một voucher để đổi.`);return}
+  picked=c.box.checked?[...picked,code]:picked.filter(x=>x!==code);store.set(picked);
+  if(c.box.checked&&!still.matches){c.vy+=150;c.vx-=60;wake()}
+  report(picked.length?await copy(codes()):true)});
+zalo.addEventListener('click',e=>{
+  if(!picked.length){e.preventDefault();tell('Bạn chưa chọn voucher nào','Chọn ít nhất 1 voucher phía trên để lấy mã.');cards[0].el.scrollIntoView({behavior:still.matches?'auto':'smooth',block:'center'});cards[0].box.focus({preventScroll:true});return}
+  copy(codes())});
+picked=store.get().filter(x=>cards.some(c=>c.v.code===x)).slice(0,CONFIG.MAX);
+cards.forEach(c=>c.box.checked=picked.includes(c.v.code));
+report(true);if(picked.length)tell(`Bạn đang chọn <code>${codes()}</code>`,'Bấm nút bên dưới để chép mã và mở Zalo.');
+
+/* ---------- Bản khắc mực: mỗi kênh màu là một lớp ---------- */
+const LOGO=[...document.querySelectorAll('#mk path')].map(p=>new Path2D(p.getAttribute('d')));
+const ART={ // tọa độ theo bề ngang thẻ = 1. logo: [x,y,đường kính], rose: [x,y,bán kính,số cánh,số vòng]
+ combo:{c:[.74,.2],logo:[[.43,.17,.25],[.665,.17,.25],[.9,.17,.25]],rose:[[.665,.17,.42,8,16]]},
+ one:{c:[.8,.24],logo:[[.8,.24,.78]],rose:[[.8,.24,.46,12,16]]},
+ pair:{c:[.76,.22],logo:[[.8,.22,.56]],rose:[[.62,.22,.26,16,10],[.92,.22,.26,16,10]]},
+ rose:{c:[.78,.26],logo:[[.78,.26,.34]],rose:[[.78,.26,.5,9,20]]}};
+const plate=document.createElement('canvas');
+function etch(c,k){
+  const w=c.face.offsetWidth,h=c.face.offsetHeight,x=plate.getContext('2d'),a=ART[c.v.art];
+  plate.width=Math.round(w*k);plate.height=Math.round(h*k);
+  x.fillStyle='#000';x.fillRect(0,0,plate.width,plate.height);x.setTransform(k,0,0,k,0,0);
+  x.globalCompositeOperation='lighter';x.fillStyle='#0f0';
+  for(const[X,Y,D]of a.logo){x.save();x.translate(X*w,Y*w);x.scale(D*w/100,D*w/100);x.translate(-54.1,-49);x.globalAlpha=a.logo.length>1?.62:1;LOGO.forEach(p=>x.fill(p));x.restore()}
+  x.strokeStyle='#f00';x.lineWidth=.8;
+  for(const[X,Y,r0,n,rings]of a.rose)for(let j=0;j<rings;j++){x.beginPath();const b=r0*w*(.3+.7*j/rings);
+    for(let t=0;t<=360;t++){const A=t*Math.PI/180,r=b*(1+Math.min(.13,1.1/n)*Math.sin(n*A+j*.42));x[t?'lineTo':'moveTo'](X*w+r*Math.cos(A),Y*w+r*Math.sin(A))}x.stroke()}
+  // hoa văn lùi dần trước khi tới phần mô tả và cuống vé
+  x.globalCompositeOperation='multiply';const top=c.face.querySelector('.desc').offsetTop,g=x.createLinearGradient(0,top-70,0,top);
+  g.addColorStop(0,'#fff');g.addColorStop(1,'#1c1c1c');x.fillStyle=g;x.fillRect(0,0,w,h);
+  // chữ nổi: quầng lặng ôm theo dáng chữ, rồi tới chữ
+  x.globalCompositeOperation='source-over';
+  const el=c.face.querySelector('.amt'),cs=getComputedStyle(el);
+  x.font=`${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;x.textBaseline='alphabetic';
+  const m=x.measureText(c.v.amount),A=m.fontBoundingBoxAscent,B=m.fontBoundingBoxDescent,by=el.offsetTop+(el.offsetHeight-A-B)/2+A;
+  const pad=parseFloat(getComputedStyle(c.face.querySelector('.body')).paddingLeft),pt=parseFloat(getComputedStyle(c.face.querySelector('.body')).paddingTop);
+  x.save();x.shadowColor='#000';x.shadowBlur=16*k;x.fillStyle='#000';for(let i=0;i<3;i++)x.fillText(c.v.amount,el.offsetLeft,by);x.restore();
+  x.fillStyle='#00f';x.fillText(c.v.amount,el.offsetLeft,by);
+  x.save();x.translate(pad,pt);x.scale(42/108,42/108);x.translate(0,4);LOGO.forEach(p=>x.fill(p));x.restore();
+  return plate}
+
+/* ---------- Một WebGL context vẽ lần lượt cho cả 4 thẻ ---------- */
+const G=document.createElement('canvas');let gl,U,scale=1,ready=false;
+function setup(){
+  gl=G.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'low-power'});if(!gl)return false;
+  const p=gl.createProgram(),sh=(t,s)=>{const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(h));gl.attachShader(p,h)};
+  sh(gl.VERTEX_SHADER,'#version 300 es\nvoid main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);gl_Position=vec4(p,0.,1.);}');
+  sh(gl.FRAGMENT_SHADER,$('frag').textContent.trim());gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))return false;gl.useProgram(p);
+  U={};for(const n of['T','R','C','P0','P1','P2','K'])U[n]=gl.getUniformLocation(p,n);return true}
+const dpr=()=>Math.min(devicePixelRatio||1,2);
+function plates(){
+  let W=0,H=0;
+  for(const c of cards){c.tex??=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,c.tex);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,etch(c,dpr()));gl.generateMipmap(gl.TEXTURE_2D);
+    for(const w of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,w,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+    W=Math.max(W,plate.width);H=Math.max(H,plate.height);c.w=plate.width;c.h=plate.height;c.dirty=true}
+  G.width=W;G.height=H}
+function paint(c){
+  if(!ready||gl.isContextLost())return;const w=Math.round(c.w*scale),h=Math.round(c.h*scale),r=Math.PI/180;
+  if(c.cv.width!==w||c.cv.height!==h){c.cv.width=w;c.cv.height=h}
+  gl.viewport(0,0,w,h);gl.bindTexture(gl.TEXTURE_2D,c.tex);
+  gl.uniform2f(U.T,Math.sin(c.y*r),Math.sin(c.x*r));gl.uniform2f(U.R,w,h);gl.uniform2fv(U.C,ART[c.v.art].c);
+  c.v.ground.forEach((g,i)=>gl.uniform3fv(U['P'+i],HEX(g)));gl.uniform1f(U.K,c.v.ink);
+  gl.drawArrays(gl.TRIANGLES,0,3);c.cv.getContext('2d').drawImage(G,0,G.height-h,w,h,0,0,w,h)}
+
+/* ---------- Góc nghiêng: chuột, con quay điện thoại, hoặc vị trí cuộn. Đứng yên thì ngừng vẽ ---------- */
+let running=false,last=0,gyro=null,zero=null,n=0,slow=0;
+const clamp=(v,a)=>Math.min(a,Math.max(-a,v));
+function goal(c){
+  if(c.aim)return c.aim;if(still.matches)return{x:4,y:-6};
+  const b=c.el.getBoundingClientRect(),p=clamp((b.top+b.height/2)/innerHeight*2-1,1.2);
+  return gyro?{x:clamp(p*6+gyro.x,17),y:clamp(gyro.y-4,20)}:{x:p*9,y:-p*17-3}}
+function loop(now){
+  const raw=last?now-last:16,dt=Math.min(raw/1000,.033);last=now;let busy=false,drew=false;
+  for(const c of cards){if(!c.seen)continue;const t=goal(c);
+    for(let i=0;i<3;i++){const h=dt/3;c.vx+=(90*(t.x-c.x)-13*c.vx)*h;c.x+=c.vx*h;c.vy+=(70*(t.y-c.y)-11*c.vy)*h;c.y+=c.vy*h}
+    const move=Math.abs(t.x-c.x)+Math.abs(t.y-c.y)>.03||Math.abs(c.vx)+Math.abs(c.vy)>.08;
+    if(move||c.dirty){c.dirty=false;drew=true;paint(c);const k=c.aim?.6:.32;c.tilt.style.setProperty('--rx',(c.x*k).toFixed(2));c.tilt.style.setProperty('--ry',(c.y*k).toFixed(2))}
+    busy=busy||move}
+  if(drew&&raw<250){n++;slow+=raw;if(n===40){if(slow/40>26&&scale>.6){scale-=.2;cards.forEach(c=>c.dirty=true)}n=slow=0}}
+  if(busy&&!document.hidden)requestAnimationFrame(loop);else{running=false;last=0}}
+function wake(){if(!running){running=true;last=0;requestAnimationFrame(loop)}}
+addEventListener('scroll',wake,{passive:true});document.addEventListener('visibilitychange',wake);
+for(const c of cards){
+  c.el.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const b=c.el.getBoundingClientRect();c.aim={x:-clamp((e.clientY-b.top)/b.height*2-1,1)*13,y:clamp((e.clientX-b.left)/b.width*2-1,1)*18};wake()});
+  c.el.addEventListener('pointerleave',()=>{c.aim=null;wake()})}
+const io=new IntersectionObserver(es=>{for(const e of es)cards.find(c=>c.el===e.target).seen=e.isIntersecting;wake()},{rootMargin:'60px'});cards.forEach(c=>io.observe(c.el));
+function onTilt(e){if(e.beta==null||e.gamma==null||still.matches)return;zero??={b:e.beta,g:e.gamma};
+  zero.b+=(e.beta-zero.b)*.01;zero.g+=(e.gamma-zero.g)*.01; // tư thế cầm máy tự thành mốc 0
+  gyro={x:clamp(-(e.beta-zero.b)*.8,14),y:clamp((e.gamma-zero.g)*.9,18)};wake()}
+if('DeviceOrientationEvent'in window&&matchMedia('(pointer:coarse)').matches&&!still.matches){
+  if(typeof DeviceOrientationEvent.requestPermission==='function'){const b=$('gyro');b.hidden=false; // iPhone phải hỏi quyền
+    b.onclick=async()=>{try{if(await DeviceOrientationEvent.requestPermission()==='granted')addEventListener('deviceorientation',onTilt)}catch{}b.hidden=true}}
+  else addEventListener('deviceorientation',onTilt)}
+
+const start=()=>{try{ready=setup();if(ready)plates()}catch(e){console.error(e);ready=false}document.documentElement.classList.toggle('gl',ready);
+  cards.forEach((c,i)=>{c.dirty=true;if(!still.matches){c.y=-34-i*8;c.x=14}if(ready)paint(c)});wake()};
+Promise.race([Promise.all([document.fonts.load('900 50px "Be Vietnam Pro"','1.000đ%'),document.fonts.load('500 16px "Be Vietnam Pro"','Ưu a')]),new Promise(r=>setTimeout(r,2500))]).catch(()=>{}).then(start);
+G.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;document.documentElement.classList.remove('gl')});
+G.addEventListener('webglcontextrestored',()=>{cards.forEach(c=>c.tex=null);start()});
+let rz,lw=innerWidth;addEventListener('resize',()=>{wake();if(innerWidth===lw)return;lw=innerWidth;clearTimeout(rz);rz=setTimeout(()=>{if(ready){plates();cards.forEach(paint);wake()}},150)});
+}
+</script>
+</body>
+</html>
